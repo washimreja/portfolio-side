@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Attitude Reels - Washim Reja</title>
+  
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/reels.css">
+
+  <style>
+    /* --- SEARCH BAR STYLES --- */
+    .search-bar {
+      display: flex;
+      justify-content: center;
+      margin: 20px auto;
+      max-width: 500px;
+    }
+
+    .search-bar input {
+      flex: 1;
+      padding: 12px 16px;
+      border: 2px solid var(--panel-border);
+      border-radius: 50px;
+      font-size: 16px;
+      outline: none;
+      background: var(--panel);
+      color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .search-bar input::placeholder {
+      color: #aaa;
+    }
+
+    .search-bar input:focus {
+      border-color: #00ffe7;
+      box-shadow: 0 0 10px rgba(0, 255, 231, 0.5);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="bg-wrap" aria-hidden="true">
+    <div class="bg-blob one"></div>
+    <div class="bg-blob two"></div>
+    <div class="bg-dots"></div>
+  </div>
+  
+  <div class="site-layer" style="padding: 40px;">
+    <div style="text-align: center;">
+      <h1>Attitude Reels 😎</h1>
+      <p class="muted">A collection of my trending audio and high-energy edits.</p>
+    </div>
+
+    <!-- 🔍 Search Bar -->
+    <div class="search-bar">
+      <input type="text" id="videoSearch" placeholder="🔍 Search reels...">
+    </div>
+    
+    <div class="grid" style="margin-top: 40px;">
+
+      <div class="video-card">
+        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DNQZzHhSLCz/" data-instgrm-version="14"></blockquote>
+        <h4 class="video-title">Attitude Reel 1</h4>
+      </div>
+
+      <div class="video-card">
+        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DI-v0K3yQ9D/" data-instgrm-version="14"></blockquote>
+        <h4 class="video-title">High Energy Edit</h4>
+      </div>
+      
+      <div class="video-card">
+        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DIWOye8Sh-R/" data-instgrm-version="14"></blockquote>
+        <h4 class="video-title">Trending Audio Mix</h4>
+      </div>
+      
+      <div class="video-card">
+        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DAQiSx2KzCS/" data-instgrm-version="14"></blockquote>
+        <h4 class="video-title">Cinematic Attitude</h4>
+      </div>
+      
+      <div class="video-card">
+        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DIRLPgqyH1q/" data-instgrm-version="14"></blockquote>
+        <h4 class="video-title">Bold Vibes</h4>
+      </div>
+
+      <div class="video-card">
+        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DJrRo3VIPiC/" data-instgrm-version="14"></blockquote>
+        <h4 class="video-title">Powerful Edit</h4>
+      </div>
+
+    </div>
+
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="../insta-reel.html" class="link-pill">Back to Categories</a>
+    </div>
+
+    <script async src="//www.instagram.com/embed.js"></script>
+
+    <!-- 🔄 Search Filter Script -->
+    <script>
+      const searchInput = document.getElementById('videoSearch');
+      const videoCards = document.querySelectorAll('.video-card');
+
+      searchInput.addEventListener('input', function() {
+        const query = this.value.toLowerCase();
+        videoCards.forEach(card => {
+          const title = card.querySelector('.video-title')?.textContent.toLowerCase() || '';
+          card.style.display = title.includes(query) ? '' : 'none';
+        });
+      });
+    </script>
+  </div>
+
+</body>
+</html>

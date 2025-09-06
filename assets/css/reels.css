@@ -1,0 +1,81 @@
+
+
+
+/* --- REELS PAGE STYLES --- */
+
+/* For big screens, this creates a 3-column grid */
+@media (min-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.video-card {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius);
+  padding: 12px;
+  
+  /* These lines make all cards the same height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden; /* Hides extra-long captions */
+  height: 500px; /* The correct height for tall Instagram Reels */
+}
+
+/* This makes the Instagram video itself smaller */
+.instagram-media {
+    margin: 0 auto !important;
+    max-width: 300px !important; 
+    min-width: 250px !important;
+   
+   
+}
+
+
+/* SPECIAL STYLES FOR MOBILE */
+@media (max-width: 768px) {
+  .grid {
+    /* Creates a single column on mobile */
+    grid-template-columns: 1fr; 
+  }
+
+  .video-card {
+    min-height: auto;
+    height: auto; /* On mobile, the fixed height is removed so nothing is cut off */
+    padding: 10px;
+  }
+}
+
+.template-card {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.template-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 12px rgba(0, 255, 231, 0.3);
+}
+
+.template-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.video-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #00ffe7;
+  margin-bottom: 6px;
+}
+
+.muted {
+  font-size: 14px;
+  color: var(--muted);
+}

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Washim Reja — Portfolio</title>
+  <meta name="description" content="Washim Reja — Creative Video Editor, Designer & Coder." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css"> </head>
+<body>
+
+  <div class="bg-wrap" aria-hidden="true">
+    <div class="bg-blob one"></div>
+    <div class="bg-blob two"></div>
+    <div class="bg-dots"></div>
+  </div>
+
+  <div class="site-layer">
+
+    <header class="site-header">
+      <div class="header-top">
+        <div class="logo-wrap">
+          <img src="logo.jpg" alt="Washim Logo" class="logo-img"> </div>
+
+        <div class="brand">
+          <h1>Hello, I'm <span class="name-highlight">Washim Reja</span></h1>
+          <p class="tagline">Creative Video Editor, Designer & Coder</p>
+        </div>
+
+        <div class="theme-switch-wrapper">
+            <label class="theme-switch" for="theme-toggle">
+                <input type="checkbox" id="theme-toggle" />
+                <div class="slider"></div>
+            </label>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#video">🎬 Video</a>
+        <a href="#coding">💻 Coding</a>
+        <a href="#design">🎨 Design</a>
+        <a href="#capcut">✨ CapCut</a>
+        <a href="#feedback">📩 Contact</a>
+      </nav>
+    </header>
+
+
+    <main>
+      <div class="grid">
+        <section id="video" class="card" aria-labelledby="video-title">
+          <h2 id="video-title">🎬 Video Editing</h2>
+          <p>Cinematic edits, CapCut projects and YouTube reels.</p>
+          <div class="links">
+            <a class="link-pill" href="pages/insta-reel.html">Insta Reel</a>  <a class="link-pill" href="pages/you-tube.html">YouTube</a> </div>
+        </section>
+
+        <section id="coding" class="card" aria-labelledby="coding-title">
+          <h2 id="coding-title">💻 Coding Projects</h2>
+          <p>Portfolio sites, small apps and GitHub repos.</p>
+          <div class="links">
+            <a class="link-pill" href="https://github.com/washimreja" target="_blank">GitHub</a>
+            <a class="link-pill" href="#" target="_blank">Live Demos</a>
+            <a class="link-pill" href="#" target="_blank">Portfolio Source</a>
+          </div>
+        </section>
+
+        <section id="design" class="card" aria-labelledby="design-title">
+          <h2 id="design-title">🎨 Graphic Design</h2>
+          <p>Canva, posters, and social-media graphics.</p>
+          <div class="links">
+            <a class="link-pill" href="#" target="_blank">Behance/Drive</a>
+            <a class="link-pill" href="#" target="_blank">Instagram Grid</a>
+          </div>
+        </section>
+
+        <section id="capcut" class="card" aria-labelledby="capcut-title">
+          <h2 id="capcut-title">✨ CapCut Templates</h2>
+          <p>Trending templates and clean motion edits.</p>
+          <div class="links">
+            <a class="link-pill" href="pages/capcutpart/templatepack.html" target="_blank">Template Pack</a>
+            <a class="link-pill" href="pages/capcutpart/tutorial.html" target="_blank">Tutorials</a>
+          </div>
+        </section>
+      </div>
+
+      <section id="contact" class="card" aria-labelledby="connect-title" style="margin-top:22px">
+        <h2 id="connect-title" class="center">📩 Connect With Me</h2>
+        <p class="center muted">Ready to collaborate? Reach out on any of these.</p>
+        <div class="links center" style="justify-content:center; margin-top:12px;">
+          <a class="link-pill" href="https://github.com/washimreja" target="_blank">GitHub</a>
+          <a class="link-pill" href="https://shorturl.at/Eo8Jf" target="_blank">LinkedIn</a>
+          <a class="link-pill" href="https://t.me/WRcapcut19120" target="_blank">Telegram</a>
+          <a class="link-pill" href="https://www.facebook.com/share/19eWQDVuSv/" target="_blank">Facebook</a>
+          <a class="link-pill" href="https://shorturl.at/a3gZM" target="_blank">Instagram</a>
+        </div>
+      </section>
+
+      <section id="why" class="card" aria-labelledby="why-title" style="margin-top:20px;">
+        <h2 id="why-title">🚀 Why Work With Me?</h2>
+        <div class="benefits-grid">
+          <div class="benefit">
+            <strong>Fast & Reliable</strong>
+            <p class="muted">Delivery on time. Clear milestones.</p>
+          </div>
+          <div class="benefit">
+            <strong>Creative & Clean</strong>
+            <p class="muted">Designs that look premium and work well.</p>
+          </div>
+          <div class="benefit">
+            <strong>Performance Focus</strong>
+            <p class="muted">Optimized assets and smooth UX.</p>
+          </div>
+          <div class="benefit">
+            <strong>Friendly Communication</strong>
+            <p class="muted">Updates, revisions and quick replies.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="feedback" class="card" aria-labelledby="feedback-title" style="margin-top:28px;">
+        <div class="meta">
+          <h2 id="feedback-title">📝 Send a Message</h2>
+          <p class="muted">Have a question or a project? Leave a message — I reply fast.</p>
+        </div>
+
+        <div class="form-wrap">
+          <form class="contact-form" action="https://formspree.io/f/xzzaveko" method="POST">
+            <label for="name">Your Name (optional)</label>
+            <input id="name" name="name" type="text" placeholder="Your name">
+
+            <label for="email">Your Email</label>
+            <input id="email" name="email" type="email" required placeholder="name@example.com">
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" required placeholder="Describe your project or question..."></textarea>
+
+            <input type="hidden" name="_subject" value="New message from portfolio site">
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+  
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+
+    function setTheme(theme) {
+      if (theme === 'light') {
+        document.body.classList.add('light-theme');
+        themeToggle.checked = true;
+        localStorage.setItem('theme', 'light');
+      } else {
+        document.body.classList.remove('light-theme');
+        themeToggle.checked = false;
+        localStorage.setItem('theme', 'dark');
+      }
+    }
+    
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme) {
+      setTheme(savedTheme);
+    } else if (prefersDark.matches) {
+      setTheme('dark');
+    } else {
+      setTheme('light');
+    }
+    
+    themeToggle.addEventListener('change', () => {
+      if (themeToggle.checked) {
+        setTheme('light');
+      } else {
+        setTheme('dark');
+      }
+    });
+  </script>
+
+</body>
+</html>
+
+
