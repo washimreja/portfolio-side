@@ -4,63 +4,31 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Nature Reels - Washim Reja</title>
-  
   <link rel="stylesheet" href="../../assets/css/style.css">
   <link rel="stylesheet" href="../../assets/css/reels.css">
-
-  <style>
-    /* --- SEARCH BAR STYLES --- */
-    .search-bar {
-      display: flex;
-      justify-content: center;
-      margin: 20px auto;
-      max-width: 500px;
-    }
-
-    .search-bar input {
-      flex: 1;
-      padding: 12px 16px;
-      border: 2px solid var(--panel-border);
-      border-radius: 50px;
-      font-size: 16px;
-      outline: none;
-      background: var(--panel);
-      color: #fff;
-      transition: all 0.3s ease;
-    }
-
-    .search-bar input::placeholder {
-      color: #aaa;
-    }
-
-    .search-bar input:focus {
-      border-color: #00ffe7;
-      box-shadow: 0 0 10px rgba(0, 255, 231, 0.5);
-    }
-  </style>
 </head>
-
-<body>
-
+<body data-site-root="../../">
   <div class="bg-wrap" aria-hidden="true">
     <div class="bg-blob one"></div>
     <div class="bg-blob two"></div>
     <div class="bg-dots"></div>
   </div>
-  
+
   <div class="site-layer" style="padding: 40px;">
     <div style="text-align: center;">
-      <h1>Nature Reels 🌿</h1>
+      <h1>Nature Reels</h1>
       <p class="muted">A collection of my scenic views and travel reels.</p>
     </div>
 
-    <!-- 🔍 Search Bar -->
     <div class="search-bar">
-      <input type="text" id="videoSearch" placeholder="🔍 Search reels...">
+      <div class="global-search" data-global-search>
+        <input class="global-search-input" type="search" placeholder="Search across the whole website..." aria-label="Search all website content">
+        <span class="global-search-icon" aria-hidden="true">Go</span>
+        <div class="search-results" aria-live="polite"></div>
+      </div>
     </div>
-    
-    <div class="grid" style="margin-top: 40px;">
 
+    <div class="grid" style="margin-top: 40px;">
       <div class="video-card">
         <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DLhxo4kymYB/" data-instgrm-version="14"></blockquote>
         <h4 class="video-title">Mountain Sunrise</h4>
@@ -70,17 +38,16 @@
         <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DLXUCyjtcGD/" data-instgrm-version="14"></blockquote>
         <h4 class="video-title">Forest Walk</h4>
       </div>
-      
+
       <div class="video-card">
         <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DK4ZcjlNyMk/" data-instgrm-version="14"></blockquote>
         <h4 class="video-title">Waterfall View</h4>
       </div>
-      
+
       <div class="video-card">
         <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DA8mhYNyK3O/" data-instgrm-version="14"></blockquote>
         <h4 class="video-title">Beach Sunset</h4>
       </div>
-
     </div>
 
     <div style="text-align: center; margin-top: 40px;">
@@ -88,21 +55,8 @@
     </div>
 
     <script async src="//www.instagram.com/embed.js"></script>
-
-    <!-- 🔄 Search Filter Script -->
-    <script>
-      const searchInput = document.getElementById('videoSearch');
-      const videoCards = document.querySelectorAll('.video-card');
-
-      searchInput.addEventListener('input', function() {
-        const query = this.value.toLowerCase();
-        videoCards.forEach(card => {
-          const title = card.querySelector('.video-title')?.textContent.toLowerCase() || '';
-          card.style.display = title.includes(query) ? '' : 'none';
-        });
-      });
-    </script>
   </div>
 
+  <script src="../../assets/js/site-search.js"></script>
 </body>
 </html>

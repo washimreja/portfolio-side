@@ -2,88 +2,65 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale-1" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>My YouTube Work - Washim Reja</title>
-  
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/reels.css">
-
 </head>
-<body>
-
+<body data-site-root="../">
   <div class="bg-wrap" aria-hidden="true">
     <div class="bg-blob one"></div>
     <div class="bg-blob two"></div>
     <div class="bg-dots"></div>
   </div>
-  
+
   <div class="site-layer" style="padding: 40px;">
     <div style="text-align: center;">
       <h1>My YouTube Work 🎬</h1>
       <p class="muted">A collection of my videos and reels created for YouTube.</p>
     </div>
 
-    <div class="search-wrapper">
-      <input type="search" id="videoSearch" placeholder="🔍 Search videos by title...">
+    <div class="search-bar">
+      <div class="global-search" data-global-search>
+        <input class="global-search-input" type="search" placeholder="Search across the whole website..." aria-label="Search all website content">
+        <span class="global-search-icon" aria-hidden="true">Go</span>
+        <div class="search-results" aria-live="polite"></div>
+      </div>
     </div>
+
     <div class="grid" id="videoGrid" style="margin-top: 20px;">
+      <div class="video-card">
+        <div class="youtube-embed-container">
+          <iframe src="https://www.youtube.com/embed/ylAB700uc_U" title="CapCut Pro All Problem Fix" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <h4 class="video-title">CapCut Pro All Problem Fix</h4>
+      </div>
 
       <div class="video-card">
         <div class="youtube-embed-container">
-          <iframe src="https://www.youtube.com/embed/ylAB700uc_U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/iQuAtbi9UKo" title="CapCut Pro 2024 Full Tutorial" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
         </div>
-        <h4 class="video-title">CapCut Pro All Problem Fix</h4> 
-      </div>
-     
-     
-      <div class="video-card">
-        <div class="youtube-embed-container"> 
-          <iframe src="https://www.youtube.com/embed/iQuAtbi9UKo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        </div>
-          <h4 class="video-title">CapCut Pro 2024 | Full Tutorial</h4>
-      </div>
-        
-        
-      <div class="video-card">
-      <div class="youtube-embed-container">
-         <iframe src="https://www.youtube.com/embed/kMRWLz8G5SU" title="Everyone is Lying — Dark Sides of Vibe Coding" frameborder="0" allowfullscreen></iframe>
-      </div>
-          <h4 class="video-title">Everyone is Lying — Dark Sides of Vibe Coding</h4>
-      </div>
-        
-          <p style="text-align:center; color: var(--muted); padding: 50px 0;">[Add new YouTube video here]</p>
-        <h4 class="video-title">my 2nd video</h4>
+        <h4 class="video-title">CapCut Pro 2024 | Full Tutorial</h4>
       </div>
 
+      <div class="video-card">
+        <div class="youtube-embed-container">
+          <iframe src="https://www.youtube.com/embed/kMRWLz8G5SU" title="Everyone is Lying - Dark Sides of Vibe Coding" allowfullscreen></iframe>
+        </div>
+        <h4 class="video-title">Everyone is Lying - Dark Sides of Vibe Coding</h4>
+      </div>
+
+      <div class="video-card">
+        <p style="text-align:center; color: var(--muted); padding: 50px 0;">More YouTube uploads will appear here soon.</p>
+        <h4 class="video-title">Upcoming Video Slot</h4>
+      </div>
     </div>
+
     <div style="text-align: center; margin-top: 40px;">
       <a href="../index.html" class="link-pill">Go Back to Home</a>
     </div>
-
   </div>
-  
-  <script>
-    const searchInput = document.getElementById('videoSearch');
-    const videoGrid = document.getElementById('videoGrid');
-    const videoCards = videoGrid.getElementsByClassName('video-card');
 
-    searchInput.addEventListener('keyup', function(event) {
-      const searchQuery = event.target.value.toLowerCase();
-
-      for (let i = 0; i < videoCards.length; i++) {
-        const card = videoCards[i];
-        const titleElement = card.querySelector('.video-title');
-        
-        if (titleElement) {
-          const title = titleElement.textContent.toLowerCase();
-          if (title.includes(searchQuery)) {
-            card.style.display = 'flex'; // Use 'flex' as that's the display property for video-card
-          } else {
-            card.style.display = 'none';
-          }
-        }
-      }
-    });
-  </script>
-  </body>
+  <script src="../assets/js/site-search.js"></script>
+</body>
 </html>

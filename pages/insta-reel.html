@@ -2,44 +2,51 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale-1" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Reel Categories - Washim Reja</title>
   <link rel="stylesheet" href="../assets/css/style.css">
-
 </head>
-<body>
-
+<body data-site-root="../">
   <div class="bg-wrap" aria-hidden="true">
     <div class="bg-blob one"></div>
     <div class="bg-blob two"></div>
     <div class="bg-dots"></div>
   </div>
-  
+
   <div class="site-layer" style="padding: 40px;">
-    <div style="text-align: center; margin-bottom: 40px;">
+    <div style="text-align: center; margin-bottom: 20px;">
       <h1>Instagram Reel Categories</h1>
       <p class="muted">Choose a category to explore my edits.</p>
     </div>
 
+    <div class="search-bar">
+      <div class="global-search" data-global-search>
+        <input class="global-search-input" type="search" placeholder="Search across the whole website..." aria-label="Search all website content">
+        <span class="global-search-icon" aria-hidden="true">Go</span>
+        <div class="search-results" aria-live="polite"></div>
+      </div>
+    </div>
+
     <div class="grid">
       <a href="reels/cinematic.html" class="card category-card">
-        <h2>🎬 Cinematic</h2>
-        <p>Short films & storytelling edits.</p>
+        <h2>Cinematic</h2>
+        <p>Short films and storytelling edits.</p>
       </a>
       <a href="reels/nature.html" class="card category-card">
-        <h2>🌿 Nature</h2>
+        <h2>Nature</h2>
         <p>Scenic views and travel reels.</p>
       </a>
       <a href="reels/attitude.html" class="card category-card">
-        <h2>😎 Attitude</h2>
-        <p>Trending audio & high-energy edits.</p>
+        <h2>Attitude</h2>
+        <p>Trending audio and high-energy edits.</p>
       </a>
     </div>
 
     <div style="text-align: center; margin-top: 40px;">
-        <a href="../index.html" class="link-pill">Go Back to Home</a>
+      <a href="../index.html" class="link-pill">Go Back to Home</a>
     </div>
   </div>
 
+  <script src="../assets/js/site-search.js"></script>
 </body>
 </html>

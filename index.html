@@ -7,7 +7,7 @@
   <meta name="description" content="Washim Reja — Creative Video Editor, Designer & Coder." />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css"> </head>
-<body>
+<body data-site-root="">
 
   <div class="bg-wrap" aria-hidden="true">
     <div class="bg-blob one"></div>
@@ -42,6 +42,14 @@
         <a href="#capcut">✨ CapCut</a>
         <a href="#feedback">📩 Contact</a>
       </nav>
+
+      <div class="search-wrapper">
+        <div class="global-search" data-global-search>
+          <input class="global-search-input" type="search" placeholder="Search the full website: reels, YouTube, CapCut, coding, contact..." aria-label="Search all website content">
+          <span class="global-search-icon" aria-hidden="true">Go</span>
+          <div class="search-results" aria-live="polite"></div>
+        </div>
+      </div>
     </header>
 
 
@@ -51,7 +59,10 @@
           <h2 id="video-title">🎬 Video Editing</h2>
           <p>Cinematic edits, CapCut projects and YouTube reels.</p>
           <div class="links">
-            <a class="link-pill" href="pages/insta-reel.html">Insta Reel</a>  <a class="link-pill" href="pages/you-tube.html">YouTube</a> </div>
+            <a class="link-pill" href="pages/insta-reel.html">Insta Reel</a>
+            <a class="link-pill" href="pages/you-tube.html">YouTube</a>
+          </div>
+          <a class="link-pill" href="pages/video-editing.html" style="margin-top:12px; display:inline-flex;">More Video Edits</a>
         </section>
 
         <section id="coding" class="card" aria-labelledby="coding-title">
@@ -88,10 +99,10 @@
         <p class="center muted">Ready to collaborate? Reach out on any of these.</p>
         <div class="links center" style="justify-content:center; margin-top:12px;">
           <a class="link-pill" href="https://github.com/washimreja" target="_blank">GitHub</a>
-          <a class="link-pill" href="https://shorturl.at/Eo8Jf" target="_blank">LinkedIn</a>
+          <a class="link-pill" href="https://www.linkedin.com/in/washim-reja-376832339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
           <a class="link-pill" href="https://t.me/WRcapcut19120" target="_blank">Telegram</a>
           <a class="link-pill" href="https://www.facebook.com/share/19eWQDVuSv/" target="_blank">Facebook</a>
-          <a class="link-pill" href="https://shorturl.at/a3gZM" target="_blank">Instagram</a>
+          <a class="link-pill" href="https://www.instagram.com/cinematic_vibes_by_washim?igsh=NG54cmhuejY0dDV0" target="_blank">Instagram</a>
         </div>
       </section>
 
@@ -124,17 +135,18 @@
         </div>
 
         <div class="form-wrap">
-          <form class="contact-form" action="https://formspree.io/f/xzzaveko" method="POST">
-            <label for="name">Your Name (optional)</label>
-            <input id="name" name="name" type="text" placeholder="Your name">
+          <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="1b45c4fd-950b-4c55-92e0-f1d8ac18ab55">
+            <input type="hidden" name="subject" value="New message from Washim Reja portfolio">
+
+            <label for="name">Your Name</label>
+            <input id="name" name="name" type="text" required placeholder="Your name">
 
             <label for="email">Your Email</label>
             <input id="email" name="email" type="email" required placeholder="name@example.com">
 
             <label for="message">Your Message</label>
             <textarea id="message" name="message" required placeholder="Describe your project or question..."></textarea>
-
-            <input type="hidden" name="_subject" value="New message from portfolio site">
 
             <button type="submit">Send Message</button>
           </form>
@@ -143,6 +155,7 @@
     </main>
   </div>
   
+  <script src="assets/js/site-search.js"></script>
   <script>
     const themeToggle = document.getElementById('theme-toggle');
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
