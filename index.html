@@ -3,194 +3,253 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Washim Reja — Portfolio</title>
-  <meta name="description" content="Washim Reja — Creative Video Editor, Designer & Coder." />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css"> </head>
+  <title>Washim Reja - Portfolio</title>
+  <meta name="description" content="Washim Reja - Creative Video Editor, Designer and Coder." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
 <body data-site-root="">
-
   <div class="bg-wrap" aria-hidden="true">
     <div class="bg-blob one"></div>
     <div class="bg-blob two"></div>
     <div class="bg-dots"></div>
   </div>
 
-  <div class="site-layer">
+  <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-sidebar">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
 
-    <header class="site-header">
-      <div class="header-top">
-        <div class="logo-wrap">
-          <img src="logo.jpg" alt="Washim Logo" class="logo-img"> </div>
-
-        <div class="brand">
-          <h1>Hello, I'm <span class="name-highlight">Washim Reja</span></h1>
-          <p class="tagline">Creative Video Editor, Designer & Coder</p>
-        </div>
-
-        <div class="theme-switch-wrapper">
-            <label class="theme-switch" for="theme-toggle">
-                <input type="checkbox" id="theme-toggle" />
-                <div class="slider"></div>
-            </label>
-        </div>
+  <aside class="sidebar" id="site-sidebar" aria-label="Primary">
+    <div class="sidebar-brand">
+      <div class="logo-wrap">
+        <img src="logo.jpg" alt="Washim Logo" class="logo-img">
       </div>
-
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="#video">🎬 Video</a>
-        <a href="#coding">💻 Coding</a>
-        <a href="#design">🎨 Design</a>
-        <a href="#capcut">✨ CapCut</a>
-        <a href="#feedback">📩 Contact</a>
-      </nav>
-
-      <div class="search-wrapper">
-        <div class="global-search" data-global-search>
-          <input class="global-search-input" type="search" placeholder="Search the full website: reels, YouTube, CapCut, coding, contact..." aria-label="Search all website content">
-          <span class="global-search-icon" aria-hidden="true">Go</span>
-          <div class="search-results" aria-live="polite"></div>
-        </div>
+      <div class="sidebar-copy">
+        <p class="sidebar-kicker">Washim Reja</p>
+        <h2>Creative Portfolio</h2>
+        <p>Editing, design, and code with a cinematic finish.</p>
       </div>
-    </header>
+    </div>
 
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#video">
+        <span class="nav-icon">V</span>
+        <span class="nav-text">
+          <span class="nav-label">Video</span>
+          <span class="nav-caption">Reels and edits</span>
+        </span>
+      </a>
+      <a href="#coding">
+        <span class="nav-icon">C</span>
+        <span class="nav-text">
+          <span class="nav-label">Coding</span>
+          <span class="nav-caption">Sites and builds</span>
+        </span>
+      </a>
+      <a href="#design">
+        <span class="nav-icon">D</span>
+        <span class="nav-text">
+          <span class="nav-label">Design</span>
+          <span class="nav-caption">Posters and graphics</span>
+        </span>
+      </a>
+      <a href="#capcut">
+        <span class="nav-icon">CC</span>
+        <span class="nav-text">
+          <span class="nav-label">CapCut</span>
+          <span class="nav-caption">Templates and packs</span>
+        </span>
+      </a>
+      <a href="#feedback">
+        <span class="nav-icon">CT</span>
+        <span class="nav-text">
+          <span class="nav-label">Contact</span>
+          <span class="nav-caption">Start a project</span>
+        </span>
+      </a>
+    </nav>
 
-    <main>
-      <div class="grid">
-        <section id="video" class="card" aria-labelledby="video-title">
-          <h2 id="video-title">🎬 Video Editing</h2>
-          <p>Cinematic edits, CapCut projects and YouTube reels.</p>
-          <div class="links">
-            <a class="link-pill" href="pages/insta-reel.html">Insta Reel</a>
-            <a class="link-pill" href="pages/you-tube.html">YouTube</a>
-          </div>
-          <a class="link-pill" href="pages/video-editing.html" style="margin-top:12px; display:inline-flex;">More Video Edits</a>
-        </section>
+    <div class="sidebar-footer">
+      <span class="status-pill">Available for new work</span>
+      <p>Minimal, fast, and polished portfolio sections with a focused cinematic mood.</p>
+    </div>
+  </aside>
 
-        <section id="coding" class="card" aria-labelledby="coding-title">
-          <h2 id="coding-title">💻 Coding Projects</h2>
-          <p>Portfolio sites, small apps and GitHub repos.</p>
-          <div class="links">
-            <a class="link-pill" href="https://github.com/washimreja" target="_blank">GitHub</a>
-            <a class="link-pill" href="#" target="_blank">Live Demos</a>
-            <a class="link-pill" href="#" target="_blank">Portfolio Source</a>
-          </div>
-        </section>
+  <div class="content-shell">
+    <div class="site-layer">
+      <header class="hero">
+        <p class="hero-kicker">Modern edits. Intentional design. Lightweight builds.</p>
+        <h1>Hello, I'm <span class="name-highlight">Washim Reja</span></h1>
+        <p class="tagline">I build premium-looking creative work across video editing, social design, and front-end websites with a clean, high-contrast visual style.</p>
 
-        <section id="design" class="card" aria-labelledby="design-title">
-          <h2 id="design-title">🎨 Graphic Design</h2>
-          <p>Canva, posters, and social-media graphics.</p>
-          <div class="links">
-            <a class="link-pill" href="#" target="_blank">Behance/Drive</a>
-            <a class="link-pill" href="#" target="_blank">Instagram Grid</a>
-          </div>
-        </section>
-
-        <section id="capcut" class="card" aria-labelledby="capcut-title">
-          <h2 id="capcut-title">✨ CapCut Templates</h2>
-          <p>Trending templates and clean motion edits.</p>
-          <div class="links">
-            <a class="link-pill" href="pages/capcutpart/templatepack.html" target="_blank">Template Pack</a>
-            <a class="link-pill" href="pages/capcutpart/tutorial.html" target="_blank">Tutorials</a>
-          </div>
-        </section>
-      </div>
-
-      <section id="contact" class="card" aria-labelledby="connect-title" style="margin-top:22px">
-        <h2 id="connect-title" class="center">📩 Connect With Me</h2>
-        <p class="center muted">Ready to collaborate? Reach out on any of these.</p>
-        <div class="links center" style="justify-content:center; margin-top:12px;">
-          <a class="link-pill" href="https://github.com/washimreja" target="_blank">GitHub</a>
-          <a class="link-pill" href="https://www.linkedin.com/in/washim-reja-376832339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
-          <a class="link-pill" href="https://t.me/WRcapcut19120" target="_blank">Telegram</a>
-          <a class="link-pill" href="https://www.facebook.com/share/19eWQDVuSv/" target="_blank">Facebook</a>
-          <a class="link-pill" href="https://www.instagram.com/cinematic_vibes_by_washim?igsh=NG54cmhuejY0dDV0" target="_blank">Instagram</a>
-        </div>
-      </section>
-
-      <section id="why" class="card" aria-labelledby="why-title" style="margin-top:20px;">
-        <h2 id="why-title">🚀 Why Work With Me?</h2>
-        <div class="benefits-grid">
-          <div class="benefit">
-            <strong>Fast & Reliable</strong>
-            <p class="muted">Delivery on time. Clear milestones.</p>
-          </div>
-          <div class="benefit">
-            <strong>Creative & Clean</strong>
-            <p class="muted">Designs that look premium and work well.</p>
-          </div>
-          <div class="benefit">
-            <strong>Performance Focus</strong>
-            <p class="muted">Optimized assets and smooth UX.</p>
-          </div>
-          <div class="benefit">
-            <strong>Friendly Communication</strong>
-            <p class="muted">Updates, revisions and quick replies.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="feedback" class="card" aria-labelledby="feedback-title" style="margin-top:28px;">
-        <div class="meta">
-          <h2 id="feedback-title">📝 Send a Message</h2>
-          <p class="muted">Have a question or a project? Leave a message — I reply fast.</p>
+        <div class="hero-actions">
+          <a class="hero-action primary" href="#feedback">Start a Project</a>
+          <a class="hero-action" href="#video">View Featured Work</a>
         </div>
 
-        <div class="form-wrap">
-          <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-            <input type="hidden" name="access_key" value="1b45c4fd-950b-4c55-92e0-f1d8ac18ab55">
-            <input type="hidden" name="subject" value="New message from Washim Reja portfolio">
-
-            <label for="name">Your Name</label>
-            <input id="name" name="name" type="text" required placeholder="Your name">
-
-            <label for="email">Your Email</label>
-            <input id="email" name="email" type="email" required placeholder="name@example.com">
-
-            <label for="message">Your Message</label>
-            <textarea id="message" name="message" required placeholder="Describe your project or question..."></textarea>
-
-            <button type="submit">Send Message</button>
-          </form>
+        <div class="search-wrapper">
+          <div class="global-search" data-global-search>
+            <input class="global-search-input" type="search" placeholder="Search the full website: reels, YouTube, CapCut, coding, contact..." aria-label="Search all website content">
+            <span class="global-search-icon" aria-hidden="true">Go</span>
+            <div class="search-results" aria-live="polite"></div>
+          </div>
         </div>
-      </section>
-    </main>
+      </header>
+
+      <main class="main-content">
+        <div class="grid">
+          <section id="video" class="card" aria-labelledby="video-title">
+            <p class="section-tag">Video Editing</p>
+            <h2 id="video-title">Cinematic edits for reels and YouTube</h2>
+            <p>Short-form storytelling, punchy social content, and clean edit packs built to feel sharp, modern, and watchable.</p>
+            <div class="links">
+              <a class="link-pill" href="pages/insta-reel.html">Insta Reel</a>
+              <a class="link-pill" href="pages/you-tube.html">YouTube</a>
+            </div>
+            <a class="link-pill stacked-link" href="pages/video-editing.html">More Video Edits</a>
+          </section>
+
+          <section id="coding" class="card" aria-labelledby="coding-title">
+            <p class="section-tag">Coding</p>
+            <h2 id="coding-title">Small apps and clean portfolio builds</h2>
+            <p>Front-end projects, GitHub work, and lightweight interfaces designed to stay fast while still feeling premium.</p>
+            <div class="links">
+              <a class="link-pill" href="https://github.com/washimreja" target="_blank">GitHub</a>
+              <a class="link-pill" href="#" target="_blank">Live Demos</a>
+              <a class="link-pill" href="#" target="_blank">Portfolio Source</a>
+            </div>
+          </section>
+
+          <section id="design" class="card" aria-labelledby="design-title">
+            <p class="section-tag">Design</p>
+            <h2 id="design-title">Graphics with a strong social-first look</h2>
+            <p>Posters, Canva designs, thumbnails, and brand graphics that stay bold without getting messy or generic.</p>
+            <div class="links">
+              <a class="link-pill" href="#" target="_blank">Behance/Drive</a>
+              <a class="link-pill" href="#" target="_blank">Instagram Grid</a>
+            </div>
+          </section>
+
+          <section id="capcut" class="card" aria-labelledby="capcut-title">
+            <p class="section-tag">CapCut</p>
+            <h2 id="capcut-title">Template packs and motion-ready assets</h2>
+            <p>Trending CapCut resources, template packs, and reusable motion edits for creators who want a cleaner finish.</p>
+            <div class="links">
+              <a class="link-pill" href="pages/capcutpart/templatepack.html" target="_blank">Template Pack</a>
+              <a class="link-pill" href="pages/capcutpart/tutorial.html" target="_blank">Tutorials</a>
+            </div>
+          </section>
+        </div>
+
+        <div class="stack-sections">
+          <section id="contact" class="card" aria-labelledby="connect-title">
+            <p class="section-tag center">Social Links</p>
+            <h2 id="connect-title" class="center">Connect With Me</h2>
+            <p class="center muted">Ready to collaborate? Reach out on any of these.</p>
+            <div class="links center" style="justify-content:center; margin-top:18px;">
+              <a class="link-pill" href="https://github.com/washimreja" target="_blank">GitHub</a>
+              <a class="link-pill" href="https://www.linkedin.com/in/washim-reja-376832339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+              <a class="link-pill" href="https://t.me/WRcapcut19120" target="_blank">Telegram</a>
+              <a class="link-pill" href="https://www.facebook.com/share/19eWQDVuSv/" target="_blank">Facebook</a>
+              <a class="link-pill" href="https://www.instagram.com/cinematic_vibes_by_washim?igsh=NG54cmhuejY0dDV0" target="_blank">Instagram</a>
+            </div>
+          </section>
+
+          <section id="why" class="card" aria-labelledby="why-title">
+            <p class="section-tag">Why Work With Me</p>
+            <h2 id="why-title">Fast communication and premium presentation</h2>
+            <div class="benefits-grid">
+              <div class="benefit">
+                <strong>Fast and reliable</strong>
+                <p class="muted">Clear updates, practical timelines, and dependable delivery.</p>
+              </div>
+              <div class="benefit">
+                <strong>Creative but clean</strong>
+                <p class="muted">Visually rich work that still feels structured and readable.</p>
+              </div>
+              <div class="benefit">
+                <strong>Performance focused</strong>
+                <p class="muted">Lightweight pages and optimized media wherever possible.</p>
+              </div>
+              <div class="benefit">
+                <strong>Friendly collaboration</strong>
+                <p class="muted">Quick replies, clear revisions, and low-friction teamwork.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="feedback" class="card" aria-labelledby="feedback-title">
+            <div class="meta">
+              <p class="section-tag">Contact Form</p>
+              <h2 id="feedback-title">Send a message</h2>
+              <p class="muted">Have a question or a project? Leave a message and I will get back to you fast.</p>
+            </div>
+
+            <div class="form-wrap">
+              <form class="contact-form" action="https://formspree.io/f/xzzaveko" method="POST">
+                <label for="name">Your Name</label>
+                <input id="name" name="name" type="text" required placeholder="Your name">
+
+                <label for="email">Your Email</label>
+                <input id="email" name="email" type="email" required placeholder="name@example.com">
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" required placeholder="Describe your project or question..."></textarea>
+
+                <input type="hidden" name="_subject" value="New message from Washim Reja portfolio">
+
+                <button type="submit">Send Message</button>
+              </form>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
   </div>
-  
+
   <script src="assets/js/site-search.js"></script>
   <script>
-    const themeToggle = document.getElementById('theme-toggle');
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const body = document.body;
+    const sidebarToggle = document.getElementById("sidebar-toggle");
+    const sidebarBackdrop = document.getElementById("sidebar-backdrop");
+    const sidebarLinks = document.querySelectorAll(".site-nav a");
 
-    function setTheme(theme) {
-      if (theme === 'light') {
-        document.body.classList.add('light-theme');
-        themeToggle.checked = true;
-        localStorage.setItem('theme', 'light');
+    function closeSidebar() {
+      body.classList.remove("nav-open");
+      sidebarToggle.setAttribute("aria-expanded", "false");
+    }
+
+    function openSidebar() {
+      body.classList.add("nav-open");
+      sidebarToggle.setAttribute("aria-expanded", "true");
+    }
+
+    sidebarToggle.addEventListener("click", () => {
+      if (body.classList.contains("nav-open")) {
+        closeSidebar();
       } else {
-        document.body.classList.remove('light-theme');
-        themeToggle.checked = false;
-        localStorage.setItem('theme', 'dark');
+        openSidebar();
       }
-    }
-    
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) {
-      setTheme(savedTheme);
-    } else if (prefersDark.matches) {
-      setTheme('dark');
-    } else {
-      setTheme('light');
-    }
-    
-    themeToggle.addEventListener('change', () => {
-      if (themeToggle.checked) {
-        setTheme('light');
-      } else {
-        setTheme('dark');
+    });
+
+    sidebarBackdrop.addEventListener("click", closeSidebar);
+
+    sidebarLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        if (window.innerWidth <= 1080) {
+          closeSidebar();
+        }
+      });
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 1080) {
+        closeSidebar();
       }
     });
   </script>
-
 </body>
 </html>
-
-
